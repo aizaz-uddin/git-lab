@@ -44,3 +44,8 @@ editor for git to use in the future
 #3 Central Repository – The code is stored in one place online, so everyone always has access to the latest version without manually sending files back and forth.
 
 #a gotignore file tells git which files or patterns to ignore.
+
+#5.3
+
+#A merge conflict occurs when two branches have incompatible changes to the
+#same location in a file, and Git cannot merge them automatically.
